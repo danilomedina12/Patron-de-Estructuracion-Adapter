@@ -1,1 +1,1 @@
-# Patr-n-de-Estructuraci-n-Adapter
+# Patron-de-Estructuracion-Adapter

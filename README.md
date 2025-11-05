@@ -1,0 +1,1 @@
+# Patr-n-de-Estructuraci-n-Adapter
